@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Kalkulator</title>
+</head>
+<body>
+  <div class="kalkulator">
+        <div class="layar" id="layar">0</div>
+
+        <div class="tombol-grid">
+            <button class="btn btn-clear span-3" onclick="bersihkan()">C</button>
+            <button class="btn btn-operator" onclick="tambahKarakter('/')">÷</button>
+
+            <button class="btn" onclick="tambahKarakter('7')">7</button>
+            <button class="btn" onclick="tambahKarakter('8')">8</button>
+            <button class="btn" onclick="tambahKarakter('9')">9</button>
+            <button class="btn btn-operator" onclick="tambahKarakter('*')">x</button>
+
+            <button class="btn" onclick="tambahKarakter('4')">4</button>
+            <button class="btn" onclick="tambahKarakter('5')">5</button>
+            <button class="btn" onclick="tambahKarakter('6')">6</button>
+            <button class="btn btn-operator" onclick="tambahKarakter('-')">-</button>
+
+            <button class="btn" onclick="tambahKarakter('1')">1</button>
+            <button class="btn" onclick="tambahKarakter('2')">2</button>
+            <button class="btn" onclick="tambahKarakter('3')">3</button>
+            <button class="btn btn-operator" onclick="tambahKarakter('+')">+</button>
+
+            <button class="btn span-2" onclick="tambahKarakter('0')">0</button>
+            <button class="btn" onclick="tambahKarakter('.')">.</button>
+            <button class="btn btn-sama-dengan" onclick="hitungHasil()">=</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

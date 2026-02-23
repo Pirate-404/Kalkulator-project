@@ -1,0 +1,84 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #2c3e50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.kalkulator {
+    background-color: #ecf0f1;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 20px 40px rgba(0,0,0,0.4);
+    width: 320px;
+}
+
+/* Desain Layar */
+.layar {
+    background-color: #34495e;
+    color: #00ff00; /* Warna hijau ala digital */
+    font-size: 45px;
+    text-align: right;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    font-family: 'Courier New', Courier, monospace;
+    overflow-x: auto;
+    box-shadow: inset 0px 5px 10px rgba(0,0,0,0.5); /* Efek layar tenggelam */
+}
+
+/* CSS Grid untuk menyusun tombol 4 kolom */
+.tombol-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Menggabungkan kolom (misal tombol 0 dan C biar lebih panjang) */
+.span-2 { grid-column: span 2; }
+.span-3 { grid-column: span 3; }
+
+/* Desain Dasar Tombol 3D */
+.btn {
+    background-color: #bdc3c7;
+    border: none;
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #2c3e50;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0px 6px 0px #95a5a6; /* Ketebalan bawah tombol */
+    transition: all 0.1s; /* Animasi mulus */
+}
+
+/* Efek saat tombol ditekan (Melesak ke dalam) */
+.btn:active {
+    transform: translateY(6px); /* Tombol turun */
+    box-shadow: 0px 0px 0px #95a5a6; /* Bayangan hilang */
+}
+
+/* Mewarnai tombol khusus agar lebih intuitif */
+.btn-operator {
+    background-color: #f39c12;
+    color: white;
+    box-shadow: 0px 6px 0px #d68910;
+}
+.btn-operator:active { box-shadow: 0px 0px 0px #d68910; }
+
+.btn-sama-dengan {
+    background-color: #27ae60;
+    color: white;
+    box-shadow: 0px 6px 0px #229954;
+}
+.btn-sama-dengan:active { box-shadow: 0px 0px 0px #229954; }
+
+.btn-clear {
+    background-color: #e74c3c;
+    color: white;
+    box-shadow: 0px 6px 0px #c0392b;
+}
+.btn-clear:active { box-shadow: 0px 0px 0px #c0392b; }
